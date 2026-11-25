@@ -1,5 +1,5 @@
 # 1970 - M468A - wbsps - module - m468a-m498 swtich modules_small.jpeg
-Wiki page: [M468A](../../../PAGES/M468A.md)
+Wiki page: [M468A](../../../../PAGES/M468A.md)
 
 
 - **Year:** 1970 (module estimate (family))
@@ -14,7 +14,7 @@ Wiki page: [M468A](../../../PAGES/M468A.md)
 
 ```json
 {
- "file": "Modules/ROUTING/M468A/1970 - M468A - wbsps - module - m468a-m498 swtich modules_small.jpeg",
+ "file": "Modules/ROUTING/M468A/PHOTOS/1970 - M468A - wbsps - module - m468a-m498 swtich modules_small.jpeg",
  "sha256": "141da58d962fd0a7746073dc708bcc6683c802da8fd414467020d511ee94745c",
  "kind": "module",
  "models": [
