@@ -1,6 +1,6 @@
 # M468A Switch Module · Routing
 
-Ward-Beck Systems M468A, 1970|3. Wiki page: [M468A on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/PAGES/M468A.html)
+Ward-Beck Systems M468A, 1970|3. Wiki page: [M468A on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/MODULES.ROUTING.M468A/)
 
 | Folder | What is in it | Files |
 |---|---|---|

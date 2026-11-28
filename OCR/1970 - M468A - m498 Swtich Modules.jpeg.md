@@ -1,5 +1,5 @@
 # 1970 - M468A - m498 Swtich Modules.jpeg
-Wiki page: [M468A](../../../../PAGES/M468A.md)
+Wiki page: [M468A](../)
 
 
 - **Year:** 1970 (module estimate (family))
